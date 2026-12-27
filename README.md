@@ -2,7 +2,7 @@
 
 An open-source, vision-guided SCARA robotic arm platform featuring inverse kinematics, computer vision, ESP32 control, and a real-time digital twin.
 
-> "Share what you know: every arm that moves teaches the next engineer."
+> "Science knows no country, because knowledge belongs to humanity, and is the torch which illuminates the world." — Louis Pasteur"
 
 ## What is inside
 
