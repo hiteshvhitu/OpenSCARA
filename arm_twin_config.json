@@ -1,0 +1,63 @@
+{
+  "settings": {
+    "upper_arm_length": 9.6,
+    "forearm_length": 10.3,
+    "grip_length": 3.4,
+    "plane": "horizontal",
+    "z_target": "arm",
+    "belt_ratio": 1.0,
+    "invert_x": false,
+    "invert_y": false,
+    "invert_z": false,
+    "wrist_neutral": 90.0,
+    "claw_closed": 60.0,
+    "claw_open": 0.0,
+    "invert_wrist": true,
+    "delay_factor": 1.0,
+    "playback_speed": 1.0,
+    "servo_speed": 180.0,
+    "simultaneous": false,
+    "esp32_host": "http://192.168.4.1",
+    "esp32_forward_api": false,
+    "job_dry_run": true,
+    "approval_timeout": 5.0,
+    "job_settle": 0.5,
+    "x_min": -180.0,
+    "x_max": 180.0,
+    "y_min": -160.0,
+    "y_max": 160.0,
+    "z_min": -10.0,
+    "z_max": 10.0
+  },
+  "calibration": {
+    "x+": 10.0,
+    "x-": 10.0,
+    "y+": 10.0,
+    "y-": 10.0,
+    "z+": 200.0,
+    "z-": 200.0
+  },
+  "samples": {
+    "x+": [],
+    "x-": [],
+    "y+": [],
+    "y-": [],
+    "z+": [],
+    "z-": [],
+    "belt": []
+  },
+  "step_limits": {
+    "x": {
+      "min": null,
+      "max": null
+    },
+    "y": {
+      "min": null,
+      "max": null
+    },
+    "z": {
+      "min": null,
+      "max": null
+    }
+  }
+}
