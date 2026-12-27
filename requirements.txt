@@ -1,5 +1,6 @@
-PySide6
+pyside6
 pyvista
 pyvistaqt
 numpy
-opencv-python-headless
+requests
+opencv-python
